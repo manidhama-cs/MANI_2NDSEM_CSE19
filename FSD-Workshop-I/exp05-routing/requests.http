@@ -1,0 +1,21 @@
+### List students
+GET http://localhost:3001/students
+
+### Add a student
+POST http://localhost:3001/students
+Content-Type: application/json
+
+{
+  "name": "Asha"
+}
+
+### Update student 1
+PUT http://localhost:3001/students/1
+Content-Type: application/json
+
+{
+  "name": "Mani Dhama"
+}
+
+### Delete student 1
+DELETE http://localhost:3001/students/1
