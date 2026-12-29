@@ -1,0 +1,16 @@
+.dashboard {
+  display: grid;
+  grid-template-columns: 220px minmax(0, 1fr);
+  grid-template-areas: "sidebar content";
+  gap: 1rem;
+}
+
+.sidebar { grid-area: sidebar; }
+.content { grid-area: content; }
+
+@media (max-width: 650px) {
+  .dashboard {
+    grid-template-columns: 1fr;
+    grid-template-areas: "content" "sidebar";
+  }
+}
