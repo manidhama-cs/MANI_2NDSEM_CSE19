@@ -1,0 +1,21 @@
+{
+  "name": "fsd-workshop-i",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Semester III Full Stack Development Workshop-I practicals",
+  "scripts": {
+    "exp1": "node exp01-events/index.js",
+    "exp2": "node exp02-files/index.js",
+    "exp3": "node exp03-http/index.js",
+    "exp4": "node exp04-graphql/index.js",
+    "exp5": "node exp05-routing/index.js",
+    "exp6": "node exp06-express-pages/index.js",
+    "exp9": "node exp09-student-api/index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "express-graphql": "^0.12.0",
+    "graphql": "^15.10.1",
+    "mongodb": "^6.12.0"
+  }
+}
