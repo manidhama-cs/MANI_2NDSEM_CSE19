@@ -1,0 +1,12 @@
+.toolbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.toolbar a {
+  padding: 0.5rem 0.75rem;
+  text-decoration: none;
+}
