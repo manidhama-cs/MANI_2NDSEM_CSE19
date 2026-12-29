@@ -1,0 +1,17 @@
+# Try these operations in the GraphiQL interface.
+
+query GetAllStudents {
+  students {
+    id
+    name
+    age
+  }
+}
+
+query GetOneStudent {
+  student(id: "1") {
+    id
+    name
+    age
+  }
+}
